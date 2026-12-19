@@ -1,6 +1,6 @@
 # Pastry Demand Analysis: Ordering Smarter to Cut Waste
 
-**Cafe in Bali · Feb–Nov 2026 · SQL (BigQuery) · Data Studio**
+**Prelude Uluwatu · Feb–Nov 2026 · SQL (BigQuery) · Data Studio**
 
 ## Summary
 A cafe was throwing away pastry often: the supplier's minimum order (5 pieces, 6 for banana danish) was more than 2 days of sales, and pastry lasts 2 days. I analysed 10 months of POS data and found that **87% of pastry sales happen on weekdays** and **plain croissant sells on only 47% of open days**. The cafe now orders by "cover period" instead of a fixed schedule, and is testing frozen plain croissant baked each morning.
